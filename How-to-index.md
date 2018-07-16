@@ -1,6 +1,6 @@
 At the moment, Stanford Arclight is not in an exploratory phase, and the indexing is being done locally.
 
-There is a `data` directory on the server.  This directory contains a git repository with the EAD to be used for Stanford Arclight.
+There is a `data` directory on the server.  This directory contains a [git repository](https://github.com/sul-dlss/stanford-arclight-test-data) with the EAD to be used for Stanford Arclight.
 
 You must be in the root of the rails app in order to index.
 
