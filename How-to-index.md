@@ -20,5 +20,5 @@ $ SOLR_URL=https://solr.host/solr/solr-core REPOSITORY_ID=sul-spec REPOSITORY_FI
 
 ### To index a directory of files
 ```
-$ SOLR_URL=https://solr.host/solr/solr-core REPOSITORY_ID=sul-spec REPOSITORY_FILE=config/repositories.yml DIR=~/data/sul-spec bundle exec rake arclight:index
+$ SOLR_URL=https://solr.host/solr/solr-core REPOSITORY_ID=sul-spec REPOSITORY_FILE=config/repositories.yml DIR=~/data/sul-spec bundle exec rake arclight:index_dir
 ```
